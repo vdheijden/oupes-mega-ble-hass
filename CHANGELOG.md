@@ -2,7 +2,9 @@
 
 ## master
 
-* _...Add new stuff here..._
+* **WiFi provisioning recovery:** reworked failed setup handling to distinguish BLE and WiFi
+  provisioning failures, validate optional BSSID values, and keep credentials/configuration
+  compatible with upstream pairing and reconfigure flows.
 
 ## 2.2.0 - 2026-12-30
 
